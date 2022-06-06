@@ -10,7 +10,7 @@
 
 我们所有的工作都会放在 <a href="https://github.com/easywecom/easyWeCom_Dashboard" target="_blank">GitHub</a>上。不管是核心团队的成员还是外部贡献者的 pull request 都需要经过同样流程的 review，也非常欢迎各位开发者 Review 并参与讨论。
 
-参考资料： <a href="https://github.com/easywecom/easyWeCom_Dashboard/blob/main/.github/%E4%BB%A3%E7%A0%81%E8%A7%84%E8%8C%83%E4%B8%8E%E5%AE%A1%E6%A0%B8%E6%B5%81%E7%A8%8B.md" target="_blank">代码规范与审核流程</a>
+参考资料： <a href="https://github.com/easywecom/easyWeCom_Dashboard/wiki/CODING_STYLE.md" target="_blank">代码规范与审核流程</a>
 
 #### **分支管理**
 
